@@ -2,9 +2,9 @@ const items = [
     { id: 1, categoria: "INSTRUMENTOS", objetivo: "guitarra", condicion: "nrp" },
     { id: 2, categoria: "PROFESIONES", objetivo: "jardinero", condicion: "rp+" },
     { id: 3, categoria: "INSTRUMENTOS", objetivo: "clarinete", condicion: "nrp" },
-    { id: 4, categoria: "PROFESIONES", objetivo: "veterinario", condicion: "rp+" },
-    { id: 5, categoria: "PROFESIONES", objetivo: "bombero", condicion: "rp-" },
-    { id: 6, categoria: "FRUTAS", objetivo: "melón", condicion: "rp-" },
+    { id: 4, categoria: "PROFESIONES", objetivo: "bombero", condicion: "rp-" },
+    { id: 5, categoria: "FRUTAS", objetivo: "melón", condicion: "rp-" },
+    { id: 6, categoria: "PROFESIONES", objetivo: "veterinario", condicion: "rp+" },
     { id: 7, categoria: "ESPECIAS", objetivo: "azafrán", condicion: "nrp" },
     { id: 8, categoria: "ANIMALES", objetivo: "tiburón", condicion: "rp-" },
     { id: 9, categoria: "DEPORTE", objetivo: "boxeo", condicion: "rp+" },
@@ -22,19 +22,19 @@ const items = [
     { id: 21, categoria: "PROFESIONES", objetivo: "dentista", condicion: "rp+" },
     { id: 22, categoria: "INSTRUMENTOS", objetivo: "violín", condicion: "nrp" },
     { id: 23, categoria: "DEPORTE", objetivo: "atletismo", condicion: "rp-" },
-    { id: 24, categoria: "DEPORTE", objetivo: "natación", condicion: "rp+" },
-    { id: 25, categoria: "ESPECIAS", objetivo: "tomillo", condicion: "nrp" },
+    { id: 24, categoria: "ESPECIAS", objetivo: "tomillo", condicion: "nrp" },
+    { id: 25, categoria: "DEPORTE", objetivo: "natación", condicion: "rp+" },
     { id: 26, categoria: "FRUTAS", objetivo: "ciruela", condicion: "rp-" },
-    { id: 27, categoria: "FRUTAS", objetivo: "piña", condicion: "rp+" },
-    { id: 28, categoria: "INSTRUMENTOS", objetivo: "saxofón", condicion: "nrp" },
+    { id: 27, categoria: "INSTRUMENTOS", objetivo: "saxofón", condicion: "nrp" },
+    { id: 28, categoria: "FRUTAS", objetivo: "piña", condicion: "rp+" },
     { id: 29, categoria: "PROFESIONES", objetivo: "fontanero", condicion: "rp-" },
     { id: 30, categoria: "ANIMALES", objetivo: "burro", condicion: "rp+" },
-    { id: 31, categoria: "ESPECIAS", objetivo: "orégano", condicion: "nrp" },
+    { id: 31, categoria: "ANIMALES", objetivo: "paloma", condicion: "rp+" },
     { id: 32, categoria: "DEPORTE", objetivo: "patinaje", condicion: "rp-" },
     { id: 33, categoria: "ANIMALES", objetivo: "oveja", condicion: "rp+" },
     { id: 34, categoria: "ESPECIAS", objetivo: "canela", condicion: "nrp" },
     { id: 35, categoria: "ANIMALES", objetivo: "caballo", condicion: "rp-" },
-    { id: 36, categoria: "ANIMALES", objetivo: "paloma", condicion: "rp+" }
+    { id: 36, categoria: "ESPECIAS", objetivo: "orégano", condicion: "nrp" }
 ];
 
 let chart = null;
