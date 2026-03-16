@@ -32,9 +32,9 @@ const items = [
     { id: 31, categoria: "ESPECIAS", objetivo: "orégano", condicion: "nrp" },
     { id: 32, categoria: "DEPORTE", objetivo: "patinaje", condicion: "rp-" },
     { id: 33, categoria: "ANIMALES", objetivo: "oveja", condicion: "rp+" },
-    { id: 34, categoria: "ANIMALES", objetivo: "paloma", condicion: "rp+" },
+    { id: 34, categoria: "ESPECIAS", objetivo: "canela", condicion: "nrp" },
     { id: 35, categoria: "ANIMALES", objetivo: "caballo", condicion: "rp-" },
-    { id: 36, categoria: "ESPECIAS", objetivo: "canela", condicion: "nrp" }
+    { id: 36, categoria: "ANIMALES", objetivo: "paloma", condicion: "rp+" }
 ];
 
 let chart = null;
